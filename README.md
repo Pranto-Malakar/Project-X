@@ -33,3 +33,25 @@ Traffic violations in Bangladesh are traditionally processed manually, leading t
 - **Cloud Backend**: Node.js/Django, PostgreSQL, AWS S3, ML pipelines.
 
 ---
+
+## 👥 Team Members & Roles
+
+- **Pranto Malakar** — QA  
+  Ensured quality assurance, testing, and bug tracking across modules.
+
+- **Suman Deka** — DevOps  
+  Managed CI/CD pipelines, containerization, and cloud deployment.
+
+- **Dhrubo Chowdury** — Full Stack Developer  
+  Built backend services and integrated them with the mobile frontend.
+
+- **Sabbir Rahman** — UI/UX Designer  
+  Designed user-friendly interfaces and optimized user experience flows.
+
+- **Emrul Hasan** — Product Management Lead  
+  Coordinated project scope, milestones, and stakeholder communication.
+
+- **Mostafa Tanvir** — Business Ops Lead  
+  Focused on operational strategy, scalability, and real-world deployment feasibility.
+
+  ---
